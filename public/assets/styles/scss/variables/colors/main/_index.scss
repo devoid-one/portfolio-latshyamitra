@@ -1,0 +1,221 @@
+// Body
+    $body-bg: $default;
+    $body-color: $dark;
+
+
+
+// for Headings
+    // Primary Colors
+        $_title_default_light_color: #fff;
+        $_title_secondary_light_color: #fff;
+    // Secondary Colors
+        $_title_default_dark_color: #000;
+        $_title_secondary_dark_color: #000;
+    //  Event Colors
+        $_title_hover_color: #000;
+        $_title_active_color: #000;
+
+
+
+// for Sub Headings
+    // Primary Colors
+        $_sub-title_default_light_color: #fff;
+        $_sub-title_secondary_light_color: #fff;
+    // Secondary Colors
+        $_sub-title_default_dark_color: #000;
+        $_sub-title_secondary_dark_color: #000;
+    //  Event Colors
+        $_sub-title_hover_color: #000;
+        $_sub-title_active_color: #000;
+
+
+
+// for Typo
+    // Primary Colors
+        $_typo_default_light_color: #fff;
+        $_typo_secondary_light_color: #fff;
+    // Secondary Colors
+        $_typo_default_dark_color: #000;
+        $_typo_secondary_dark_color: #000;
+    //  Event Colors
+        $_typo_hover_color: #000;
+        $_typo_active_color: #000;
+
+
+
+
+// for Links
+    // Primary Colors
+        $_link_default_light_color: #fff;
+        $_link_secondary_light_color: #fff;
+    // Secondary Colors
+        $_link_default_dark_color: #000;
+        $_link_secondary_dark_color: #000;
+    //  Event Colors
+        $_link_hover_color: #000;
+        $_link_active_color: #000;
+
+
+
+// for Input labels
+    // Primary Colors
+        $_input-label_default_light_color: #fff;
+        $_input-label_secondary_light_color: #fff;
+    // Secondary Colors
+        $_input-label_default_dark_color: #000;
+        $_input-label_secondary_dark_color: #000;
+    //  Event Colors
+        $_input-label_hover_color: #000;
+        $_input-label_active_color: #000;
+
+
+
+
+
+// for Input titles
+    // Primary Colors
+        $_input-title_default_light_color: #fff;
+        $_input-title_secondary_light_color: #fff;
+    // Secondary Colors
+        $_input-title_default_dark_color: #000;
+        $_input-title_secondary_dark_color: #000;
+    //  Event Colors
+        $_input-title_hover_color: #000;
+        $_input-title_active_color: #000;
+
+
+
+
+
+// for Input placeholders
+    // Primary Colors
+        $_input-place_default_light_color: #fff;
+        $_input-place_secondary_light_color: #fff;
+    // Secondary Colors
+        $_input-place_default_dark_color: #000;
+        $_input-place_secondary_dark_color: #000;
+    //  Event Colors
+        $_input-place_hover_color: #000;
+        $_input-place_active_color: #000;
+
+
+
+
+
+// for Input borders
+    // Primary Colors
+        $_input-border_default_light_color: #fff;
+        $_input-border_secondary_light_color: #fff;
+    // Secondary Colors
+        $_input-border_default_dark_color: #000;
+        $_input-border_secondary_dark_color: #000;
+    //  Event Colors
+        $_input-border_active_color: #000;
+        $_input-border_hover_color: #000;
+        $_input-border_focus_color: #000;
+
+
+
+
+
+// for Input backgrounds
+    // Primary Colors
+        $_input-bg_default_light_color: #fff;
+        $_input-bg_secondary_light_color: #fff;
+    // Secondary Colors
+        $_input-bg_default_dark_color: #000;
+        $_input-bg_secondary_dark_color: #000;
+    //  Event Colors
+        $_input-bg_active_color: #000;
+        $_input-bg_hover_color: #000;
+        $_input-bg_focus_color: #000;
+
+
+
+
+// for Button backgrounds
+    // Primary Colors
+        $_btn-bg_default_light_color: $soft-200;
+        $_btn-bg_secondary_light_color: $soft-200;
+    // Secondary Colors
+        $_btn-bg_default_dark_color: $dark;
+        $_btn-bg_secondary_dark_color: $dark;
+    //  Event Colors
+        $_btn-bg_active_color: #000;
+        $_btn-bg_hover_color: #000;
+        $_btn-bg_focus_color: #000;
+
+
+
+// for Button text colors
+    // Primary Colors
+        $_btn_default_light_color: $soft-200;
+        $_btn_secondary_light_color: $dark;
+    // Secondary Colors
+        $_btn_default_dark_color: #000;
+        $_btn_secondary_dark_color: #000;
+    //  Event Colors
+        $_btn_active_color: #000;
+        $_btn_hover_color: #000;
+        $_btn_focus_color: #000;
+
+
+
+// for Button borders
+    // Primary Colors
+        $_btn-border_default_light_color: #fff;
+        $_btn-border_secondary_light_color: #fff;
+    // Secondary Colors
+        $_btn-border_default_dark_color: #000;
+        $_btn-border_secondary_dark_color: #000;
+    //  Event Colors
+        $_btn-border_active_color: #000;
+        $_btn-border_hover_color: #000;
+        $_btn-border_focus_color: #000;
+
+
+
+// for Sections
+    // Primary Colors
+        $_container_default_light_color: #fff;
+        $_container_secondary_light_color: #fff;
+    // Secondary Colors
+        $_container_default_dark_color: #000;
+        $_container_secondary_dark_color: #000;
+    //  Event Colors
+        $_container_active_color: #000;
+        $_container_hover_color: #000;
+        $_container_focus_color: #000;
+
+
+
+// for Cards/Contents (Optional)
+    // Primary Colors
+        $_content_default_light_color: #fff;
+        $_content_secondary_light_color: #fff;
+    // Secondary Colors
+        $_content_default_dark_color: #000;
+        $_content_secondary_dark_color: #000;
+    //  Event Colors
+        $_content_active_color: #000;
+        $_content_hover_color: #000;
+        $_content_focus_color: #000;
+
+
+
+
+// for errors/indicate
+    $_error_danger_color:#F46036;
+    $_error_success_color: #45B664;
+    $_error_success_border:  rgba(8, 201, 173, 1);
+    $_error_danger_border:rgba(244, 96, 54, 0.4);
+    $_mandotory: #EB5081;
+
+
+// box-shadow bg
+$_box_shadow_strong:                           rgba(0, 0, 0, 0.7);
+$_box_shadow_success:      2px 2px 4px 0px rgba(8, 201, 173, 0.4);
+$_box_shadow_danger:                      2px 2px 4px 0px #c4c4c4;
+$_box_shadow_error_danger: 2px 2px 4px 0px rgba(244, 96, 54, 0.4);
+$box-shadow-soft:  6px 6px 12px #b8b9be, -6px -6px 12px #ffffff;
+$box-shadow-light:   3px 3px 6px #b8b9be, -3px -3px 6px #ffffff;

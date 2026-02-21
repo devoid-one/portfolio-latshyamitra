@@ -1,0 +1,9 @@
+// Media Query
+@import "./media-query";
+
+@mixin margin($top:unset, $right:unset, $bottom:unset, $left:unset) {
+    margin-top: $top;
+    margin-right: $right;
+    margin-bottom: $bottom;
+    margin-left: $left;
+}

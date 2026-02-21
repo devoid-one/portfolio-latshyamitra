@@ -1,0 +1,56 @@
+._header {
+
+    &_wrapper {
+        display: flex;
+        top: 6.208rem;
+        position: relative;
+        border-radius: 8rem;
+        border: 3px solid $dark;
+        justify-content: space-between;
+        padding: 2.069rem 7.95rem 2.069rem 3.5rem;
+    }
+
+    &_logo {
+        height: 7.362rem;
+    }
+
+    &_left {
+        display: flex;
+        align-items: center;
+
+        &_item {
+            display: flex;
+        }
+    }
+    
+    &_right {
+        gap: 4.9rem;
+        display: flex;
+        align-items: center;
+        font-size: 2rem;
+
+        @media screen and (max-width:1576px) {
+            font-size: 1.8rem; // 18px
+        }
+        
+        @include for-wide {
+            font-size: 1.62rem; // 16.2px
+        }
+        
+        @include for-laptop {
+            font-size: 1.46rem; // 14.6px
+        }
+        
+        @media screen and (max-width:1160px) {
+            font-size: 1.31rem; // 13.1px
+        }
+        
+    }
+
+    &_nav {
+        &_link {
+        font-weight: 600;
+            color: $dark;
+        }
+    }
+}

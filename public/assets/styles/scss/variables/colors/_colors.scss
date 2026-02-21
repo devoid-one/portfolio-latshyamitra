@@ -1,0 +1,61 @@
+// Theme Color body
+    $default:  #FFF;
+    $dark    : #2A1C21; 
+    $soft-100: #FEF8E4; 
+    $soft-200: #FAE69D; 
+    $soft-500: #F4D255; 
+
+
+
+// Theme Color sections
+    $primary:    #FFF;
+    $dark-300:#665C5F; 
+    $secondary:  #FFF;
+    $blue:    #0056B3;
+    $blue-100:#F2EFFF;
+    $blue-200:#DDD7FB;
+    $indigo:  #6610f2;
+    $purple:  #6f42c1;
+    $pink:    #e83e8c;
+    $red:     #A91E2C;
+    $orange:  #fd7e14;
+    $yellow:  #F0B400;
+    $green:   #18634B;
+    $teal:    #0056B3;
+    $cyan:    #17a2b8;
+    // Shades of grey
+        $white:#ECF0F3; 
+        $black:#262833;
+
+
+
+// Main color variables
+    $success:       #08C9AD;
+    $info:          #0056B3;
+    $warning:       #F0B400;
+    $danger:        rgb(244, 96, 54);
+
+
+
+// Brands colors
+    $facebook:      #3b5999;
+    $twitter:       #1da1f2;
+    $google-plus:   #dd4b39;
+    $instagram:     #e4405f;
+    $pinterest:     #bd081c;
+    $youtube:       #cd201f;
+    $slack:         #3aaf85;
+    $dribbble:      #ea4c89;
+    $github:        #222222;
+    $dropbox:       #1E90FF;
+    $twitch:        #4B367C;
+    $paypal:        #ecb32c;
+    $behance:       #0057ff;
+    $reddit:        #E84422;
+
+
+
+
+@import "./header/index";
+@import "./main/index";
+@import "./footer/index";

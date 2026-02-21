@@ -1,0 +1,278 @@
+._hero {
+    &_wrapper {
+        display: flex;
+        margin-top: 9.004rem;
+        padding-top:2.802rem ;
+        padding-bottom:5.518rem ;
+        display: flex;
+
+        @include for-wide {
+            gap: 2.8rem;
+        }
+    }
+    
+    &_left {
+        display: flex;
+        gap: 2.75vw;
+        width: 47.8%;
+        flex-direction: column;
+        padding-right: 2.8rem;
+
+        &_title {
+            span {
+                color: $dark-300;
+                display: block;
+            }
+        }
+
+        &_info {
+            display: grid;
+            column-gap: 3.45vw;
+            grid-template-columns: 56% auto;
+
+            @include for-wide {
+                column-gap: 2vw;
+                grid-template-columns: 63% auto;
+            }
+        }
+        
+        &_about-me {
+            gap: 2.4vw;
+            display: flex;
+            max-width: 37.7rem;
+            flex-direction: column;
+            border-radius: 4.37rem;
+            background-color: $dark;
+            padding: 4.8rem 1.928rem 11.7rem;
+
+            &_title_wrapper {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            
+            &_title {
+                color: $soft-500;
+            }
+            
+            &_button {
+                display: flex;
+            }
+            
+            &_typo {
+                color: $white;
+                font-weight: 400;
+                font-size: 1.6rem;
+                line-height: 157%;
+            }
+
+            @include for-wide {
+                padding: 2.8rem 1.928rem 7.7rem;
+            }
+        }
+        
+        &_profile-pic {
+            width: 100%;
+            height: auto;
+
+            &_wrapper {
+                width: 100%;
+            }
+        }
+
+        &_social {
+            &_wrapper {
+                min-width: 23.6433rem;
+
+                @include for-wide {
+                    min-width: 17.732rem;
+                }
+                &_item {
+                    position: relative;
+                    width: 100%;
+                    height: fit-content;
+
+                    &_link {
+                        display: flex;
+                        width: 8rem;
+                        height: 17.5rem;
+                        position: absolute;
+                        
+                        &_dribbble {
+                            top: 0%;
+                            right: 0%;
+                            z-index: 3;
+                        }
+                        
+                        &_insta {
+                            top: -1rem;
+                            right: -1.8rem;
+                            z-index: 2;
+                            transform: rotate(300deg);
+                            transform-origin: bottom;
+
+                            @include for-wide {
+                                top: -2rem;
+                            }
+                        }
+                        
+                        &_linkedin {
+                            top: -2rem;
+                            z-index: 1;
+                            right: -1rem;
+                            transform: rotate(238deg);
+                            transform-origin: bottom;
+
+                            @include for-wide {
+                                top: -4rem;
+                                right: -2rem;
+                            }
+                        }
+
+                        @include for-wide {
+                            width: 6.5rem;
+                            height: 14.5rem;
+
+                            svg {
+                                height: inherit;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        &_profile-pic {
+            top: -6vw;
+            left: -10vw;
+            position: relative;
+
+            &_wrapper {
+            }
+        }
+
+        &_tagline {
+            top: 1.75vw;
+            left: 5vw;
+            width: 9vw;
+            height: fit-content;
+            object-fit: contain;
+            position: relative;
+            &_wrapper {
+                display: flex;
+            }
+        }
+    }
+
+    &_right {
+        width: 52.2%;
+        gap: 3.5rem;
+        display: flex;
+        flex-direction: column;
+
+        &_top {
+            gap: 3.5rem;
+            display: flex;
+            flex-direction: column;
+            border-radius: 4.37rem;
+            background-color: $blue-100;
+            padding: 4.848rem 5.7rem 2.568rem 4.9rem;    
+
+            @include for-wide {
+                gap: 2rem;
+                padding: 2.8rem 3.8rem 2.5rem 3.8rem;
+            }
+        }
+
+        &_title_wrapper {
+            display: flex;
+        }
+
+        &_title {
+            &_wrapper {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+        }
+
+        &_media_wrapper {
+            display: flex;
+            width: fit-content;
+        }
+
+        &_media {
+            width: 100%;
+            height: 100%;
+            max-width: 78rem;
+        }
+
+        &_bottom {
+            gap: 1.4rem;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border-radius: 4.37rem;
+            padding: 3.7rem 3.3rem 3.3rem 3.2rem;
+            background: white;
+
+            &::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                border-radius: 4.37rem;
+                padding: 1px;
+                background: linear-gradient(90deg, #C8C0EE 0%, #D2C286 100%);
+                -webkit-mask: 
+                    linear-gradient(#fff 0 0) content-box, 
+                    linear-gradient(#fff 0 0);
+                -webkit-mask-composite: xor;
+                mask-composite: exclude;
+                pointer-events: none;
+            }
+
+            @include for-wide {
+                gap: 1rem;
+                padding: 2.7rem 2.3rem 2.3rem 2.2rem;
+            }
+
+            &_link {
+                gap: 1rem;
+                width: 50%;
+                display: flex;
+                padding: 3.35rem 0;
+                align-items: center;
+                justify-content: center;
+
+                @include for-wide {
+                    padding: 2.35rem 0;
+                }
+
+                &_left {
+                    background-color: $blue-200;
+                }
+
+                &_right {
+                    background-color: $soft-200;
+                }
+                
+                &s {
+                    display: flex;
+                    overflow: hidden;
+                    border-radius: 4.33rem;
+                }
+            }
+
+            &_title {
+                &_wrapper {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                }
+            }
+        }
+    }
+}

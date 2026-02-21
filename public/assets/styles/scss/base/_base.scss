@@ -1,0 +1,68 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    color: $dark;
+    max-width: 100vw;
+    overflow-x: hidden;
+    font-size: $_typo_h2;
+    font-family: $RethinkSans;
+    background-color: $body-bg;
+    font-feature-settings: "lnum", "pnum";
+    
+    @media screen and (max-width:1576px) {
+        font-size: 1.44rem; // 14.4px
+    }
+
+    @include for-wide {
+        font-size: 1.3rem; // 13px
+    }
+
+    @include for-laptop {
+        font-size: 1.17rem; // 11.7px
+    }
+
+    @media screen and (max-width:1160px) {
+        font-size: 1.05rem; // 10.5px
+    }
+    
+}
+
+._container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 161.2rem;
+    padding-left: 6.5rem;
+    padding-right: 6.5rem;    
+    
+    &_more {
+        margin: 0 auto;
+        max-width: 161.9rem;
+        padding-left: 5.268rem;
+        padding-right: 5.632rem;    
+    }
+
+    @include for-wide {
+        // padding: 13rem 6rem;
+        // max-width: 117rem;
+    }
+    
+    @include for-tablet {
+        // padding: 8rem 2rem;
+    }
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
